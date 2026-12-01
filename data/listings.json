@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T17:37:36.746433+00:00",
-  "count": 162,
+  "updated_at": "2026-12-01T08:04:21.163244+00:00",
+  "count": 160,
   "source_errors": [],
   "diagnostics": {
     "Камара на ЧСИ / Балчик": {
-      "returned": 53,
+      "returned": 47,
       "region": "Балчик"
     },
     "Камара на ЧСИ / Варна": {
@@ -357,15 +357,15 @@
       "region": "Балчик"
     },
     "Окръжен съд Варна / публични продажби": {
-      "pages_scanned": 11,
-      "rows_scanned": 121,
-      "city_rows": 41,
-      "index_candidates": 41,
-      "returned": 40,
+      "pages_scanned": 10,
+      "rows_scanned": 119,
+      "city_rows": 39,
+      "index_candidates": 39,
+      "returned": 38,
       "detail_ok": 0,
-      "fallback_from_index": 40,
-      "prices_extracted": 40,
-      "apartments": 20,
+      "fallback_from_index": 38,
+      "prices_extracted": 38,
+      "apartments": 18,
       "region": "Варна"
     },
     "Община Варна / търгове": {
@@ -382,8 +382,8 @@
       "region": "Варна"
     },
     "summary": {
-      "unique_before_filters": 209,
-      "shown_after_filters": 162,
+      "unique_before_filters": 201,
+      "shown_after_filters": 160,
       "by_region": {
         "Балчик": {
           "shown": 24,
@@ -399,16 +399,16 @@
           "deals": 7
         },
         "Варна": {
-          "shown": 138,
+          "shown": 136,
           "alerts": 8,
-          "prices": 138,
+          "prices": 136,
           "houses": 103,
-          "apartments": 20,
+          "apartments": 18,
           "buildings": 0,
           "yards": 0,
           "land": 5,
           "agri": 0,
-          "expired": 83,
+          "expired": 81,
           "deals": 41
         }
       }
@@ -1296,87 +1296,6 @@
       "source": "Окръжен съд Варна / публични продажби",
       "title": "Тристаен апартамент",
       "location": "Варна",
-      "price_bgn": 71784.0,
-      "area_sqm": 65.65,
-      "land_area_sqm": null,
-      "deadline": "30.10.2026 – 30.11.2026",
-      "url": "https://sales.bcpea.org/properties/93676",
-      "description": "Тристаен апартамент 65.65 гр. Варна гр.Варна, кв.Вл.Варненски бл.402,, вх.13, ет.3 71784.00 Румяна Велкова Тодорова 28.10.2026 11:23 30.10.2026 - 30.11.2026 01.12.2026 09:10 Сканирано обявление 1 Виж повече",
-      "category": "Апартамент",
-      "ideal_parts": false,
-      "active": true,
-      "published": "28.10.2026 11:23",
-      "document_count": 0,
-      "document_text_chars": 0,
-      "extraction_source": "официална таблица на ОС Варна",
-      "region": "Варна",
-      "uid": "bd7dc08ac0b32f39e922dae3",
-      "price_per_sqm": 1093.43,
-      "signals": [
-        "Начална цена извлечена",
-        "Изтекъл срок"
-      ],
-      "score": 73,
-      "expired": true,
-      "deal_candidate": false,
-      "deal_reasons": [
-        "Изтекъл срок (-60)",
-        "Апартамент (+40)",
-        "Отлична цена/м² ≤ 2 500 лв. (+25)",
-        "Цена до 200 000 лв. (+15)",
-        "Практична площ 50–110 м² (+10)"
-      ],
-      "score_components": [
-        {
-          "label": "Апартамент",
-          "points": 40
-        },
-        {
-          "label": "Начална цена извлечена",
-          "points": 5
-        },
-        {
-          "label": "Цена до 200 000 лв.",
-          "points": 15
-        },
-        {
-          "label": "Цена до 150 000 лв.",
-          "points": 5
-        },
-        {
-          "label": "Отлична цена/м² ≤ 2 500 лв.",
-          "points": 25
-        },
-        {
-          "label": "Практична площ 50–110 м²",
-          "points": 10
-        },
-        {
-          "label": "Тристаен апартамент",
-          "points": 10
-        },
-        {
-          "label": "гр. Варна",
-          "points": 10
-        },
-        {
-          "label": "Официален източник с извлечени данни",
-          "points": 5
-        },
-        {
-          "label": "Не са засечени идеални части",
-          "points": 8
-        },
-        {
-          "label": "Изтекъл срок",
-          "points": -60
-        }
-      ]
-    },
-    {
-      "source": "Окръжен съд Варна / публични продажби",
-      "title": "Тристаен апартамент",
-      "location": "Варна",
       "price_bgn": 108000.0,
       "area_sqm": 82.9,
       "land_area_sqm": null,
@@ -2045,87 +1964,6 @@
       "region": "Варна",
       "uid": "f2f850cc992e747b741427f2",
       "price_per_sqm": 1716.44,
-      "signals": [
-        "Начална цена извлечена",
-        "Изтекъл срок"
-      ],
-      "score": 71,
-      "expired": true,
-      "deal_candidate": false,
-      "deal_reasons": [
-        "Изтекъл срок (-60)",
-        "Апартамент (+40)",
-        "Отлична цена/м² ≤ 2 500 лв. (+25)",
-        "Цена до 200 000 лв. (+15)",
-        "Практична площ 50–110 м² (+10)"
-      ],
-      "score_components": [
-        {
-          "label": "Апартамент",
-          "points": 40
-        },
-        {
-          "label": "Начална цена извлечена",
-          "points": 5
-        },
-        {
-          "label": "Цена до 200 000 лв.",
-          "points": 15
-        },
-        {
-          "label": "Цена до 150 000 лв.",
-          "points": 5
-        },
-        {
-          "label": "Отлична цена/м² ≤ 2 500 лв.",
-          "points": 25
-        },
-        {
-          "label": "Практична площ 50–110 м²",
-          "points": 10
-        },
-        {
-          "label": "Двустаен апартамент",
-          "points": 8
-        },
-        {
-          "label": "гр. Варна",
-          "points": 10
-        },
-        {
-          "label": "Официален източник с извлечени данни",
-          "points": 5
-        },
-        {
-          "label": "Не са засечени идеални части",
-          "points": 8
-        },
-        {
-          "label": "Изтекъл срок",
-          "points": -60
-        }
-      ]
-    },
-    {
-      "source": "Окръжен съд Варна / публични продажби",
-      "title": "Двустаен апартамент",
-      "location": "Варна",
-      "price_bgn": 105840.0,
-      "area_sqm": 61.93,
-      "land_area_sqm": null,
-      "deadline": "30.10.2026 – 30.11.2026",
-      "url": "https://sales.bcpea.org/properties/93675",
-      "description": "Двустаен апартамент 61.93 гр. Варна гр.Варна, ул.\"Паско Желев\" № 1 /имота не е въведен в експлоатация/ 105840.00 Румяна Велкова Тодорова 28.10.2026 11:20 30.10.2026 - 30.11.2026 01.12.2026 09:20 Сканирано обявление 1 Виж повече",
-      "category": "Апартамент",
-      "ideal_parts": false,
-      "active": true,
-      "published": "28.10.2026 11:20",
-      "document_count": 0,
-      "document_text_chars": 0,
-      "extraction_source": "официална таблица на ОС Варна",
-      "region": "Варна",
-      "uid": "25b0b539843ac79f5ddee033",
-      "price_per_sqm": 1709.03,
       "signals": [
         "Начална цена извлечена",
         "Изтекъл срок"
