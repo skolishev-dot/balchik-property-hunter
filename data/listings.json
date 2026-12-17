@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T03:44:32.537375+00:00",
+  "updated_at": "2026-12-17T12:05:49.675038+00:00",
   "count": 161,
   "source_errors": [],
   "diagnostics": {
     "Камара на ЧСИ / Балчик": {
-      "returned": 82,
+      "returned": 84,
       "region": "Балчик"
     },
     "Камара на ЧСИ / Варна": {
@@ -394,7 +394,7 @@
       "region": "Варна"
     },
     "summary": {
-      "unique_before_filters": 235,
+      "unique_before_filters": 237,
       "shown_after_filters": 161,
       "by_region": {
         "Балчик": {
