@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T02:56:12.983771+00:00",
-  "count": 134,
+  "updated_at": "2026-12-18T11:48:35.170481+00:00",
+  "count": 136,
   "source_errors": [],
   "diagnostics": {
     "Камара на ЧСИ / Балчик": {
@@ -258,19 +258,43 @@
       "region": "Балчик"
     },
     "Община Балчик / търгове": {
-      "anchors_scanned": 102,
-      "index_candidates": 8,
-      "detail_ok": 7,
+      "anchors_scanned": 104,
+      "index_candidates": 10,
+      "detail_ok": 9,
       "fallback_from_index": 0,
       "rejected_after_detail": 1,
-      "returned": 7,
+      "returned": 9,
       "pdf_documents": 0,
       "pdf_text_items": 0,
-      "prices_extracted": 7,
+      "prices_extracted": 9,
       "buildings_detected": 2,
       "trace": [
         {
           "n": 1,
+          "title": "Публичен търг с тайно наддаване на 19.01.2027 г. за продажба на имоти ЧОС в с.Ляхово и гр. Балчик",
+          "raw_href": "bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-19012027-g-za-prodazhba-na-imoti-chos-v-slyahovo-i-gr-balchik",
+          "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-19012027-g-za-prodazhba-na-imoti-chos-v-slyahovo-i-gr-balchik",
+          "status": 200,
+          "final_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-19012027-g-za-prodazhba-na-imoti-chos-v-slyahovo-i-gr-balchik",
+          "content_type": "text/html; charset=UTF-8",
+          "pdf_count": 0,
+          "pdfs": [],
+          "probe_error": ""
+        },
+        {
+          "n": 2,
+          "title": "Публичен търг с тайно наддаване на 12.01.2027 г. за продажба на имоти ЧОС в град Балчик",
+          "raw_href": "bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-12012027-g-za-prodazhba-na-imoti-chos-v-grad-balchik",
+          "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-12012027-g-za-prodazhba-na-imoti-chos-v-grad-balchik",
+          "status": 200,
+          "final_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-12012027-g-za-prodazhba-na-imoti-chos-v-grad-balchik",
+          "content_type": "text/html; charset=UTF-8",
+          "pdf_count": 0,
+          "pdfs": [],
+          "probe_error": ""
+        },
+        {
+          "n": 3,
           "title": "Протокол от проведен търг за продажба на обекти в Търговски център - Кранево",
           "raw_href": "bg/targove-i-konkursi/protokol-ot-proveden-targ-za-prodazhba-na-obekti-v-targovski-tsentar-kranevo",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/protokol-ot-proveden-targ-za-prodazhba-na-obekti-v-targovski-tsentar-kranevo",
@@ -282,7 +306,7 @@
           "probe_error": ""
         },
         {
-          "n": 2,
+          "n": 4,
           "title": "Публичен търг на 05.11.2026 г. с тайно наддаване за продажба на недвижими имоти, ЧОС в селата Ляхово, Соколово и Гурково, община Балчик",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-na-05112026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-selata-lyahovo-sokolovo-i-gurkovo-obshtina-balchik",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-na-05112026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-selata-lyahovo-sokolovo-i-gurkovo-obshtina-balchik",
@@ -294,7 +318,7 @@
           "probe_error": ""
         },
         {
-          "n": 3,
+          "n": 5,
           "title": "Публичен търг на 04.11.2026 г. с тайно наддаване за продажба на недвижими имоти, ЧОС в село Преспа, община Балчик",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-na-04112026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-selo-prespa-obshtina-balchik",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-na-04112026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-selo-prespa-obshtina-balchik",
@@ -306,7 +330,7 @@
           "probe_error": ""
         },
         {
-          "n": 4,
+          "n": 6,
           "title": "Публичен търг с явно наддаване за продажба на 18 броя самостоятелни търговски обекти в с. Кранево",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-s-yavno-naddavane-za-prodazhba-na-18-broya-samostoyatelni-targovski-obekti-v-s-kranevo",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-yavno-naddavane-za-prodazhba-na-18-broya-samostoyatelni-targovski-obekti-v-s-kranevo",
@@ -318,7 +342,7 @@
           "probe_error": ""
         },
         {
-          "n": 5,
+          "n": 7,
           "title": "Публичен търг на 04.08.2026 г. с тайно наддаване за продажба на недвижими имоти, ЧОС в село Оброчище, община Балчик",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-selo-obrochishte-obshtina-balchik",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-selo-obrochishte-obshtina-balchik",
@@ -330,7 +354,7 @@
           "probe_error": ""
         },
         {
-          "n": 6,
+          "n": 8,
           "title": "Публичен търг на 17.06.2026 г. с тайно наддаване за продажба на недвижими имоти, ЧОС в с.Змеево, общ.Балчик",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-na-17062026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-szmeevo-obshtbalchik",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-na-17062026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-szmeevo-obshtbalchik",
@@ -342,7 +366,7 @@
           "probe_error": ""
         },
         {
-          "n": 7,
+          "n": 9,
           "title": "Публичен търг с тайно наддаване за продажба на недвижим имот, ЧОС, земеделска земя – лозе, трета категория с идентификатор № 02508.38.21, град Балчик",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-za-prodazhba-na-nedvizhim-imot-chos-zemedelska-zemya-loze-treta-kategoriya-s-identifikator-025083821",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-za-prodazhba-na-nedvizhim-imot-chos-zemedelska-zemya-loze-treta-kategoriya-s-identifikator-025083821",
@@ -354,7 +378,7 @@
           "probe_error": ""
         },
         {
-          "n": 8,
+          "n": 10,
           "title": "Публичен търг на 05.03.2026 г. с тайно наддаване за продажба на недвижими имоти, ЧОС в гр.Балчик",
           "raw_href": "bg/targove-i-konkursi/publichen-targ-na-05032026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-grbalchik",
           "normalized_url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-na-05032026-g-s-tayno-naddavane-za-prodazhba-na-nedvizhimi-imoti-chos-v-grbalchik",
@@ -394,21 +418,21 @@
       "region": "Варна"
     },
     "summary": {
-      "unique_before_filters": 210,
-      "shown_after_filters": 134,
+      "unique_before_filters": 212,
+      "shown_after_filters": 136,
       "by_region": {
         "Балчик": {
-          "shown": 25,
-          "alerts": 5,
-          "prices": 22,
+          "shown": 27,
+          "alerts": 7,
+          "prices": 24,
           "houses": 10,
           "apartments": 2,
           "buildings": 0,
-          "yards": 7,
+          "yards": 9,
           "land": 2,
           "agri": 3,
           "expired": 17,
-          "deals": 6
+          "deals": 8
         },
         "Варна": {
           "shown": 109,
@@ -987,6 +1011,128 @@
         {
           "label": "Къща + двор/парцел",
           "points": 35
+        },
+        {
+          "label": "Цена до 200 000 лв.",
+          "points": 20
+        },
+        {
+          "label": "Цена до 120 000 лв.",
+          "points": 10
+        },
+        {
+          "label": "Предпочитан район",
+          "points": 10
+        },
+        {
+          "label": "Не са засечени идеални части",
+          "points": 8
+        },
+        {
+          "label": "Активен срок",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "source": "Община Балчик / търгове",
+      "title": "Достъпност",
+      "location": "Балчик",
+      "price_bgn": 24961.67,
+      "area_sqm": null,
+      "land_area_sqm": null,
+      "deadline": "08.01.2027",
+      "url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-12012027-g-za-prodazhba-na-imoti-chos-v-grad-balchik",
+      "description": "публикувано на: 18.12.2026 г. Утвърдил: НИКОЛАЙ АНГЕЛОВ Кмет на Община Балчик На основание чл. 35, ал. 1 от ЗОС; чл. 44 от НОРПУРОИ на ОбС-Балчик, приета с Решение №238/27.02.2009г. на ОбС–Балчик, Решения № 765/26.11.2026 год., № 655/09.07.2026 год., № 654/09.07.2026 год. на Общински съвет Балчик и във връзка със Заповед № 1628/07.12.2026 год. на Кмета на Община Балчик. ОБЯВЯВА публичен търг с тайно наддаване за продажба на недвижими имоти, частна общинска собственост, както следва: 1.Застроен урегулиран поземлен имот УПИ ХV, кв. 1046 по ПУП на град Балчик представляващ ПИ № 02508.74.295 по кадастралната карта на град Балчик, с площ 713.00 м2, при начална цена за провеждане на търга 12 762.70 евро (дванадесет хиляди седемстотин шестдесет и две евро и седемдесет евроцента), без ДДС. 2.Застроен урегулиран поземлен имот УПИ V, кв. 1045 по ПУП на град Балчик представляващ ПИ № 02508.74.315 по кадастралната карта на град Балчик, с площ 533.00 м2, при начална цена за провеждане на търга 9 183.59 евро (девет хиляди сто осемдесет и три евро и петдесет и девет евро), без ДДС. 3.Застроен урегулиран поземлен имот УПИ ІV, кв. 1045 по ПУП на град Балчик представляващ ПИ № 02508.74.314 по кадастралната карта на град Балчик, с площ 313.00 м2, при начална цена за провеждане на търга 5 393.00 евро (пет хиляди триста деветдесет и три евро), без ДДС. Търгът ще се проведе на 12.01.2027 год. от 10.00 ч. в залата на ОбА - Балчик в сградата на пл. ”21 септември” № 6. Закупуването на тръжни книжа – всеки работен ден от 21.12.2026 г. до 08.01.2027 г на касата на ОбА - Балчик. Депозитът за участие в търга се внася на касата на Община Балчик или по посочена в тръжните книжа банкова сметка, в срок до 15.30 часа на 08.01.2027 г. Заявление за участие, комплектовано с изискуемите документи се подава в срок до 16.00 ч. на 08.01.2027 год. в отдел „ГРАО“ (деловодство) на Община Балчик. адрес: град Балчик, пл. „21 септември“ № 6. За справки : тел. 0579 7-10-41 М.Караиванова, Й.Денева Актуално Новини Събития Събития през 2026 година Обявления Обществени консултации Заповеди и решения относно ПУП Търгове и конкурси Заповеди Уведомления и решения във връзка с инвестиционни предложения Разпределение на пасища и мери от ДПФ и ОПФ Конкурси човешки ресурси Съобщения Други обяви Обявления ЧСИ, СИНДИЦИ и ЛИКВИДАТОРИ Уведомления по чл.65 от ЗОС Общи административни актове Обявления на комисията по жилищно настаняване Полезни връзки Проекти Покани и съобщения Текущи проекти Стратегически план за развитие на земеделието и селските райони на Република България за периода 2023-2027 г. Реализирани проекти Избори Нов избор за президент и вицепрезидент на Република България (II тур) на 01 ноември 2026 г. Избори за президент и вицепрезидент на Република България на 25 октомври 2026 г Избори за Народно събрание на 19 април 2026 г. Избори за Народно събрание на 27 октомври 2024 г. Избори за членове на Европейския парламент от Република България и Народно събрание на 09 юни 2024 г. Местни избори 2023 Преброяване Профил на купувача Контактен център Национален телефон за информация 0700 18 708 Горещ телефон За сигнали, жалби, предложения 0579 710 77 Публичен търг с тайно наддаване на 12.01.2027 г. за продажба на имоти ЧОС в град Балчик",
+      "category": "УПИ/дворно място",
+      "ideal_parts": false,
+      "active": true,
+      "published": "18.12.2026",
+      "document_count": 0,
+      "document_text_chars": 0,
+      "extraction_source": "страница",
+      "region": "Балчик",
+      "uid": "ad23e97b9f2133f842ed0fc9",
+      "price_per_sqm": null,
+      "signals": [
+        "Двор/УПИ засечен",
+        "Начална цена извлечена"
+      ],
+      "score": 84,
+      "expired": false,
+      "deal_candidate": true,
+      "deal_reasons": [
+        "УПИ/дворно място (+26)",
+        "Цена до 200 000 лв. (+20)",
+        "Цена до 120 000 лв. (+10)",
+        "Предпочитан район (+10)",
+        "Активен срок (+10)"
+      ],
+      "score_components": [
+        {
+          "label": "УПИ/дворно място",
+          "points": 26
+        },
+        {
+          "label": "Цена до 200 000 лв.",
+          "points": 20
+        },
+        {
+          "label": "Цена до 120 000 лв.",
+          "points": 10
+        },
+        {
+          "label": "Предпочитан район",
+          "points": 10
+        },
+        {
+          "label": "Не са засечени идеални части",
+          "points": 8
+        },
+        {
+          "label": "Активен срок",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "source": "Община Балчик / търгове",
+      "title": "Достъпност",
+      "location": "Балчик",
+      "price_bgn": 26421.31,
+      "area_sqm": null,
+      "land_area_sqm": null,
+      "deadline": "15.01.2027",
+      "url": "https://www.balchik.bg/bg/targove-i-konkursi/publichen-targ-s-tayno-naddavane-na-19012027-g-za-prodazhba-na-imoti-chos-v-slyahovo-i-gr-balchik",
+      "description": "публикувано на: 18.12.2026 г. Утвърдил: НИКОЛАЙ АНГЕЛОВ Кмет на Община Балчик На основание чл. 35, ал. 1 от ЗОС; чл. 44 от НОРПУРОИ на ОбС-Балчик, приета с Решение №238/27.02.2009г. на ОбС–Балчик, Решения № 737/22.10.2026 год., № 738/22.10.2026 год. на Общински съвет Балчик и във връзка със Заповед № 1627/07.12.2026 год. на Кмета на Община Балчик. ОБЯВЯВА публичен търг с тайно наддаване за продажба на недвижими имоти, частна общинска собственост, както следва: 1.Застроен урегулиран поземлен имот УПИ VІІІ, кв. 201 по ПУП на град Балчик представляващ ПИ № 02508.85.364 по кадастралната карта на град Балчик, с площ 395.00 м2, при начална цена за провеждане на търга 13 509.00 евро (тринадесет хиляди петстотин и девет евро), без ДДС. 2.Застроен урегулиран поземлен имот УПИ ІV, кв. 4 по ПУП на село Ляхово, представляващ ПИ № 44882.501.27 по кадастралната карта на село Ляхово, ул. „Втора“ № 2А с площ 370.00 м2, при начална цена за провеждане на търга 3 803.60 евро (три хиляди осемстотин и три евро и шестдесет евроцента), без ДДС. Търгът ще се проведе на 19.01.2027 год. от 10.00 ч. в залата на ОбА - Балчик в сградата на пл. ”21 септември” № 6. Закупуването на тръжни книжа – всеки работен ден от 29.12.2026 г. до 15.01.2027 г на касата на ОбА - Балчик. Депозитът за участие в търга се внася на касата на Община Балчик или по посочена в тръжните книжа банкова сметка, в срок до 15.30 часа на 15.01.2027 г. Заявление за участие, комплектовано с изискуемите документи се подава в срок до 16.00 ч. на 15.01.2027 год. в отдел „ГРАО“ (деловодство) на Община Балчик. адрес: град Балчик, пл. „21 септември“ № 6. За справки : тел. 0579 7-10-41 М.Караиванова, Й.Денева Актуално Новини Събития Събития през 2026 година Обявления Обществени консултации Заповеди и решения относно ПУП Търгове и конкурси Заповеди Уведомления и решения във връзка с инвестиционни предложения Разпределение на пасища и мери от ДПФ и ОПФ Конкурси човешки ресурси Съобщения Други обяви Обявления ЧСИ, СИНДИЦИ и ЛИКВИДАТОРИ Уведомления по чл.65 от ЗОС Общи административни актове Обявления на комисията по жилищно настаняване Полезни връзки Проекти Покани и съобщения Текущи проекти Стратегически план за развитие на земеделието и селските райони на Република България за периода 2023-2027 г. Реализирани проекти Избори Нов избор за президент и вицепрезидент на Република България (II тур) на 01 ноември 2026 г. Избори за президент и вицепрезидент на Република България на 25 октомври 2026 г Избори за Народно събрание на 19 април 2026 г. Избори за Народно събрание на 27 октомври 2024 г. Избори за членове на Европейския парламент от Република България и Народно събрание на 09 юни 2024 г. Местни избори 2023 Преброяване Профил на купувача Контактен център Национален телефон за информация 0700 18 708 Горещ телефон За сигнали, жалби, предложения 0579 710 77 Публичен търг с тайно наддаване на 19.01.2027 г. за продажба на имоти ЧОС в с.Ляхово и гр. Балчик",
+      "category": "УПИ/дворно място",
+      "ideal_parts": false,
+      "active": true,
+      "published": "18.12.2026",
+      "document_count": 0,
+      "document_text_chars": 0,
+      "extraction_source": "страница",
+      "region": "Балчик",
+      "uid": "5f4369257720edd5cafa42d8",
+      "price_per_sqm": null,
+      "signals": [
+        "Двор/УПИ засечен",
+        "Начална цена извлечена"
+      ],
+      "score": 84,
+      "expired": false,
+      "deal_candidate": true,
+      "deal_reasons": [
+        "УПИ/дворно място (+26)",
+        "Цена до 200 000 лв. (+20)",
+        "Цена до 120 000 лв. (+10)",
+        "Предпочитан район (+10)",
+        "Активен срок (+10)"
+      ],
+      "score_components": [
+        {
+          "label": "УПИ/дворно място",
+          "points": 26
         },
         {
           "label": "Цена до 200 000 лв.",
