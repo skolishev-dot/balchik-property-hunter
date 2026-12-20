@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-20T02:36:46.884447+00:00",
+  "updated_at": "2026-12-20T11:24:59.204451+00:00",
   "count": 138,
-  "source_errors": [],
+  "source_errors": [
+    "Община Варна / търгове: Неуспешно изтегляне: https://www.varna.bg/bg/privatizaciq: HTTPSConnectionPool(host='www.varna.bg', port=443): Max retries exceeded with url: /bg/privatizaciq (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.varna.bg', port=443) at 0x7ff587bf7bf0>, 'Connection to www.varna.bg timed out. (connect timeout=35)'))"
+  ],
   "diagnostics": {
     "Камара на ЧСИ / Балчик": {
       "returned": 84,
@@ -405,16 +407,7 @@
       "region": "Варна"
     },
     "Община Варна / търгове": {
-      "anchors_scanned": 0,
-      "index_candidates": 0,
-      "detail_ok": 0,
-      "fallback_from_index": 0,
-      "rejected_after_detail": 0,
-      "returned": 0,
-      "pdf_documents": 0,
-      "pdf_text_items": 0,
-      "prices_extracted": 0,
-      "buildings_detected": 0,
+      "error": "Неуспешно изтегляне: https://www.varna.bg/bg/privatizaciq: HTTPSConnectionPool(host='www.varna.bg', port=443): Max retries exceeded with url: /bg/privatizaciq (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.varna.bg', port=443) at 0x7ff587bf7bf0>, 'Connection to www.varna.bg timed out. (connect timeout=35)'))",
       "region": "Варна"
     },
     "summary": {
